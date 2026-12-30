@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1018">
+<meta name="description" content="Pranav Ranjan, Computer Science student at IIIT Kottayam. Explore software engineering, full-stack and applied AI projects.">
+<title>Pranav Ranjan | Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#home" aria-label="Pranav Ranjan home"><span class="brand-mark">PR<span>.</span></span><span class="brand-name">Pranav Ranjan</span></a>
+    <button id="menu" class="menu" type="button" aria-expanded="false" aria-controls="nav-links">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="nav-links" aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-small nav-resume" href="Pranav_Ranjan_Resume.pdf" download>Resume <span class="download-icon" aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<main id="home">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-main">
+      <div class="availability"><span></span> Open to summer internship opportunities</div>
+      <h1 id="hero-title">Hi, I’m<br>Pranav <em>Ranjan.</em></h1>
+      <p class="hero-role">Software developer <span>·</span> Applied AI</p>
+      <p class="hero-description">I build useful software at the intersection of full-stack development and intelligent systems. I’m a third-year Computer Science student at IIIT Kottayam who loves turning ideas into working products.</p>
+      <div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn secondary" href="Pranav_Ranjan_Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-social"><a href="https://github.com/PranavRanjan171" target="_blank" rel="noopener">GitHub</a><span></span><a href="https://www.linkedin.com/in/pranav-ranjan-37b66a324/" target="_blank" rel="noopener">LinkedIn</a><span></span><a href="mailto:pranavranjan9647@gmail.com">Email</a></div>
+    </div>
+    <aside class="hero-card" aria-label="Profile at a glance">
+      <div class="hero-card-top"><span class="mini-tag">Developer portfolio</span><button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Pause motion</button></div>
+      <div class="hero-graphic"><canvas id="hero-3d" aria-hidden="true"></canvas><div class="portrait-frame"><img src="pranav-portrait.webp" alt="Portrait of Pranav Ranjan" width="1536" height="2048" fetchpriority="high"></div><div class="scene-corner tl" aria-hidden="true"></div><div class="scene-corner br" aria-hidden="true"></div></div>
+      <div class="hero-card-bottom">
+        <div class="profile-label">CURRENTLY AT</div>
+        <div class="school-name">IIIT Kottayam</div>
+        <div class="school-meta">B.Tech CSE <span>2024 – 2028</span></div>
+        <div class="hero-stats"><div><strong>5</strong><span>Featured projects</span></div><div><strong>7.00</strong><span>Current CGPA</span></div></div>
+      </div>
+    </aside>
+  </section>
+  <section class="work-section wrap" id="work" aria-labelledby="work-title">
+    <div class="section-head"><div><p class="section-kicker">PROJECTS</p><h2 id="work-title">Built with purpose.</h2></div><p>From medical computer vision to everyday tools, these are the systems I’ve helped build and the products I’ve shipped.</p></div>
+    <article class="featured project">
+      <div class="featured-content">
+        <div class="project-meta"><span class="category">AI &amp; Computer Vision</span><span>Team project</span></div>
+        <h3>NeuroVision</h3>
+        <p class="project-subtitle">AI-powered brain tumour analysis</p>
+        <p>Collaborated on a brain MRI analysis application combining YOLOv26 for tumour detection and localisation with ResNet50 and a custom CNN for classification. The team worked with labelled MRI datasets, model evaluation and tumour-region extraction, with outputs integrated into a web interface.</p>
+        <div class="tags"><span>Python</span><span>YOLOv26</span><span>ResNet50</span><span>Computer Vision</span></div>
+        <a class="project-link" href="https://github.com/lakshmisatwika28-lang/NeuroVision-AI-Powered-Brain-Tumour-Analysis-Agent.git" target="_blank" rel="noopener">View team repository</a>
+      </div>
+      <div class="neuro-visual project-visual" aria-label="Illustration of model pipeline and team validation results">
+        <div class="visual-heading"><span>NEUROVISION</span><span>MODEL PIPELINE</span></div>
+        <div class="pipeline"><div class="pipeline-box"><span class="pipeline-symbol">▣</span><span>MRI image</span></div><div class="pipeline-wire"></div><div class="pipeline-box"><span class="pipeline-symbol">⌗</span><span>Detection</span></div><div class="pipeline-wire"></div><div class="pipeline-box"><span class="pipeline-symbol">◉</span><span>Classification</span></div></div>
+        <div class="metric-title">Team validation results</div>
+        <div class="model-metrics"><div><strong>0.845</strong><span>mAP@50</span><div class="metric-track"><i style="width:84.5%"></i></div></div><div><strong>0.602</strong><span>mAP@50–95</span><div class="metric-track"><i style="width:60.2%"></i></div></div></div>
+        <p class="visual-caption">Project-reported validation metrics, not clinical performance.</p>
+      </div>
+    </article>
+    <div class="project-grid">
+      <article class="project">
+        <div class="project-visual health-visual">
+          <div class="visual-heading"><span>HEALTECH</span><span>EMERGENCY WORKFLOW</span></div>
+          <div class="health-flow"><div class="health-icon" aria-hidden="true">+</div><div class="health-lines"><span>Find nearby hospitals</span><span>View routes &amp; ETA</span><span>Emergency SOS</span><span>Ambulance booking</span></div></div>
+        </div>
+        <div class="project-content"><div class="project-meta"><span class="category">Healthcare</span><span>Team project</span></div><h3>HEALTECH</h3><p class="project-subtitle">Emergency hospital &amp; SOS system</p><p>Built the frontend for hospital discovery, maps and emergency workflows, including ambulance booking and AI Health Buddy chat. Designed a responsive interface with mock data and deployed it to Vercel.</p><div class="tags"><span>React</span><span>Vite</span><span>Vercel</span></div><a class="project-link" href="https://heal-tech-nearby-emergency-hospital.vercel.app/" target="_blank" rel="noopener">Live demo</a></div>
+      </article>
+      <article class="project">
+        <div class="project-visual auto-visual">
+          <div class="visual-heading"><span>AUTOMIND AI</span><span>CAR DISCOVERY</span></div>
+          <div class="auto-metrics"><div><strong>1,092</strong><span>Car listings</span></div><div><strong>191</strong><span>Models</span></div><div><strong>30</strong><span>Brands</span></div></div>
+          <div class="auto-test"><span class="checkmark">✓</span><span>229 automated tests</span><span>Python + JS</span></div>
+        </div>
+        <div class="project-content"><div class="project-meta"><span class="category">Applied AI</span><span>Solo project</span></div><h3>AutoMind AI</h3><p class="project-subtitle">Natural-language car recommender</p><p>Built an engine that interprets car preferences from plain-English queries, compares options, and calculates five-year ownership costs. Created a guided finder and 229 tests, including cross-engine parity checks.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>pytest</span></div><a class="project-link" href="https://github.com/PranavRanjan171/AUTOMIND-AI" target="_blank" rel="noopener">View GitHub</a></div>
+      </article>
+      <article class="project">
+        <div class="project-visual serene-visual"><div class="visual-heading"><span>SERENESPACES</span><span>RELATIONAL DATA</span></div><div class="database-map"><div class="entity">Agents <span>↔</span></div><div class="entity main-entity">Properties</div><div class="entity">Customers <span>↔</span></div><div class="entity transaction">Transactions</div></div><p class="visual-caption">Structured property management workflow</p></div>
+        <div class="project-content"><div class="project-meta"><span class="category">Database Systems</span><span>Team project</span></div><h3>SereneSpaces</h3><p class="project-subtitle">Real estate management system</p><p>Developed a system for agents, properties, customers and payment transactions. Used relational data structures and SQL workflows to support data integrity, property browsing and transaction management.</p><div class="tags"><span>SQL</span><span>DBMS</span><span>Relational Design</span></div><a class="project-link" href="https://github.com/lakshmisatwika28-lang/SereneSpaces-Real-Estate-Website.git" target="_blank" rel="noopener">View team repository</a></div>
+      </article>
+      <article class="project">
+        <div class="project-visual cricket-visual"><div class="visual-heading"><span>CRIKSY</span><span>OFFLINE-FIRST SCORER</span></div><div class="score-demo"><div class="score-top"><span>Example scoreboard</span><span>6.2 overs</span></div><div class="score-main"><strong>68<span>/2</span></strong><div class="balls"><i>1</i><i>4</i><i>0</i><i>W</i><i>6</i><i>2</i></div></div><div class="score-bottom"><span>Ball-by-ball scoring</span><span>4 match formats</span></div></div></div>
+        <div class="project-content"><div class="project-meta"><span class="category">Web Application</span><span>Solo project</span></div><h3>Criksy</h3><p class="project-subtitle">Street cricket scoring app</p><p>Built an offline-first scoring app with four match formats, tournament fixtures, points tables, NRR, player leaderboards, QR spectator mode and shareable scorecards.</p><div class="tags"><span>JavaScript</span><span>HTML/CSS</span><span>Vercel</span><span>PWA</span></div><a class="project-link" href="https://cricksy.vercel.app/" target="_blank" rel="noopener">Live demo</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="about-section" id="about"><div class="wrap about-grid">
+    <div><p class="section-kicker">ABOUT ME</p><h2>Curious by nature.<br>Builder by choice.</h2><p class="about-lead">I’m Pranav Ranjan, a B.Tech Computer Science and Engineering student at IIIT Kottayam. I enjoy working through challenging technical problems and making software that people can actually use.</p><p>I’m particularly interested in full-stack engineering, NLP and LLM-powered applications. I’m strengthening my foundations in data structures, system thinking and building reliable products as I prepare for software engineering internships.</p><a class="project-link" href="mailto:pranavranjan9647@gmail.com">Get in touch</a></div>
+    <div class="education"><h3>Education</h3><div class="edu-item"><div class="edu-date">2024 – 2028</div><h4>Indian Institute of Information Technology, Kottayam</h4><p>B.Tech · Computer Science and Engineering</p><div class="edu-grade">7.00 / 10 <span>Current CGPA</span></div></div><div class="edu-item"><div class="edu-date">2022 – 2024</div><h4>The Velammal International School, Ponneri</h4><p>Class 12 · 80.2%</p></div><div class="edu-item"><h4>Chennai Public School, Anna Nagar</h4><p>Class 10 · 84.4%</p></div></div>
+  </div></section>
+  <section class="skills-section wrap" id="skills"><div class="section-head"><div><p class="section-kicker">TECHNICAL TOOLKIT</p><h2>What I work with.</h2></div><p>Languages, frameworks and tools I’ve used in my coursework and projects.</p></div>
+    <div class="skills-grid">
+    <article class="skill"><div class="skill-icon code-icon">&lt;/&gt;</div><h3>Languages</h3><div class="skill-tags"><span>Python</span><span>JavaScript (ES6+)</span><span>Java</span><span>C</span><span>SQL</span><span>HTML</span><span>CSS</span></div></article>
+    <article class="skill"><div class="skill-icon">▦</div><h3>Web &amp; backend</h3><div class="skill-tags"><span>React</span><span>Vite</span><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>REST APIs</span></div></article>
+    <article class="skill"><div class="skill-icon">◉</div><h3>AI &amp; data</h3><div class="skill-tags"><span>Computer Vision</span><span>YOLOv26</span><span>ResNet50</span><span>MongoDB</span><span>Relational DBs</span></div></article>
+    <article class="skill"><div class="skill-icon">⚙</div><h3>Tools &amp; systems</h3><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Vercel</span><span>VS Code</span><span>pytest</span><span>MATLAB</span><span>OpenMP</span></div></article></div>
+  </section>
+  <section id="contact" class="contact"><div class="wrap contact-inner"><div><p class="section-kicker">CONTACT</p><h2>Let’s build<br>something useful.</h2><p>Interested in collaborating or have an internship opportunity? I’d love to hear from you.</p><div class="actions"><a class="btn contact-btn" href="mailto:pranavranjan9647@gmail.com">Send me an email</a><a class="btn outline-btn" href="Pranav_Ranjan_Resume.pdf" download>Download resume</a></div></div><div class="contact-details"><div><span>EMAIL</span><a href="mailto:pranavranjan9647@gmail.com">pranavranjan9647@gmail.com</a><button id="copy-email" class="copy" type="button" aria-label="Copy email address">Copy</button><p id="copy-status" class="sr-only" aria-live="polite"></p></div><div><span>LINKEDIN</span><a href="https://www.linkedin.com/in/pranav-ranjan-37b66a324/" target="_blank" rel="noopener">Pranav Ranjan</a></div><div><span>GITHUB</span><a href="https://github.com/PranavRanjan171" target="_blank" rel="noopener">@PranavRanjan171</a></div></div></div></section>
+</main>
+<footer class="wrap footer"><a href="#home" class="brand"><span class="brand-mark">PR<span>.</span></span><span>Pranav Ranjan</span></a><span>Software development · Applied AI</span><a href="#home">Back to top</a></footer>
+</body>
+</html>
